@@ -1,0 +1,13 @@
+GRUPO V - PONTEIROS
+(esses exercicios sao so pra dizer o que o programa imprime, nao pra escrever codigo)
+
+a) resultado impresso: 5 5
+
+b) resultado impresso: 5 7 7
+
+c) resultado impresso: 3 2
+
+d) resultado impresso: 37 - 10 - 38 - B
+
+Se quiser o passo a passo de cada um (explicando variavel por variavel),
+e so pedir.
